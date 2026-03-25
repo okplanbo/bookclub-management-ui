@@ -56,6 +56,9 @@ export default function LoginPage() {
     };
 
     const handleEmailChange = (value: string) => {
+        // debounce email validation
+        // clear the error message if the user starts typing again
+        // maybe we dont need state changes, save to ref?
         setEmail(value);
     }
 
